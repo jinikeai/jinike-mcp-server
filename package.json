@@ -1,0 +1,25 @@
+{
+  "name": "jinike-mcp-server",
+  "version": "1.0.0",
+  "description": "Jinike AI MCP Server - Connect Claude to your email, calendar, and tasks",
+  "type": "module",
+  "bin": {
+    "jinike-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "start": "node build/index.js"
+  },
+  "files": ["build"],
+  "keywords": ["mcp", "jinike", "email", "calendar", "tasks", "ai-agent"],
+  "author": "Jinike AI",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
