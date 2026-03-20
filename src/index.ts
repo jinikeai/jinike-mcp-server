@@ -60,7 +60,7 @@ server.tool(
       if (maxResults) params.set("maxResults", maxResults.toString());
       if (unreadOnly) params.set("unreadOnly", "true");
 
-      const data = (await jinikeAPI(`/gmail?${params.toString()}`)) as {
+      const data = (await jinikeAPI(`/v1?action=inbox`)) as {
         emails: Array<{
           from: string;
           subject: string;
@@ -196,7 +196,7 @@ server.tool(
       if (status) params.set("status", status);
       if (priority) params.set("priority", priority);
 
-      const data = (await jinikeAPI(`/tasks?${params.toString()}`)) as {
+      const data = (await jinikeAPI(`/v1?action=tasks`)) as {
         tasks: Array<{
           id: string;
           title: string;
@@ -245,11 +245,11 @@ server.tool(
   },
   async ({ title, priority, dueDate, description }) => {
     try {
-      const data = (await jinikeAPI("/tasks", "POST", {
-        action: "create",
+      const data = (await jinikeAPI("/v1", "POST", {
+        action: "create_task",
         title,
         priority: priority || "medium",
-        dueDate: dueDate || null,
+        due_date: dueDate || null,
         description: description || null,
       })) as { task: { id: string; title: string; priority: string; due_date: string | null } };
 
@@ -278,9 +278,9 @@ server.tool(
   },
   async ({ taskId }) => {
     try {
-      const data = (await jinikeAPI("/tasks", "POST", {
-        action: "complete",
-        taskId,
+      const data = (await jinikeAPI("/v1", "POST", {
+        action: "complete_task",
+        task_id: taskId,
       })) as { task: { title: string } };
 
       return {

@@ -78,7 +78,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (Mac) o
 | `JINIKE_URL` | Your Jinike instance URL | `https://jinike.ai` |
 | `JINIKE_API_KEY` | Your Jinike API key | Required |
 
-Get your API key from [jinike.ai/settings](https://jinike.ai/settings) (coming soon).
+Get your API key from [jinike.ai](https://jinike.ai) in the Settings tab.
 
 ## Requirements
 
@@ -107,7 +107,7 @@ All actions respect Jinike's Hallucination Defense System (HDS) and verification
 
 ## About Jinike AI
 
-Jinike is a personal AI agent with 55 capabilities across email, calendar, tasks, finances, health, and creative projects. Patent-pending Hallucination Defense System. One subscription. One intelligence.
+Jinike is a personal AI life operating system with 55 capabilities across 9 pillars. Gmail, Outlook, Google Calendar, Slack, LinkedIn, X/Twitter, Instagram integrations deployed. Patent-pending Hallucination Defense System. Jinike AI, LLC.
 
 **Website**: [jinike.ai](https://jinike.ai)
 
